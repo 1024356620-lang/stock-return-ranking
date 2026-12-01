@@ -1,0 +1,181 @@
+{
+  "status": "passed",
+  "training_runs": [
+    {
+      "year": 2023,
+      "mode": "rank",
+      "seed": 0,
+      "epochs_run": 11,
+      "best_epoch": 1
+    },
+    {
+      "year": 2023,
+      "mode": "rank",
+      "seed": 1,
+      "epochs_run": 16,
+      "best_epoch": 6
+    },
+    {
+      "year": 2023,
+      "mode": "rank",
+      "seed": 2,
+      "epochs_run": 12,
+      "best_epoch": 2
+    },
+    {
+      "year": 2023,
+      "mode": "mse",
+      "seed": 0,
+      "epochs_run": 13,
+      "best_epoch": 3
+    },
+    {
+      "year": 2023,
+      "mode": "mse",
+      "seed": 1,
+      "epochs_run": 16,
+      "best_epoch": 6
+    },
+    {
+      "year": 2023,
+      "mode": "mse",
+      "seed": 2,
+      "epochs_run": 14,
+      "best_epoch": 4
+    },
+    {
+      "year": 2024,
+      "mode": "rank",
+      "seed": 0,
+      "epochs_run": 11,
+      "best_epoch": 1
+    },
+    {
+      "year": 2024,
+      "mode": "rank",
+      "seed": 1,
+      "epochs_run": 19,
+      "best_epoch": 9
+    },
+    {
+      "year": 2024,
+      "mode": "rank",
+      "seed": 2,
+      "epochs_run": 20,
+      "best_epoch": 10
+    },
+    {
+      "year": 2024,
+      "mode": "mse",
+      "seed": 0,
+      "epochs_run": 11,
+      "best_epoch": 1
+    },
+    {
+      "year": 2024,
+      "mode": "mse",
+      "seed": 1,
+      "epochs_run": 11,
+      "best_epoch": 1
+    },
+    {
+      "year": 2024,
+      "mode": "mse",
+      "seed": 2,
+      "epochs_run": 12,
+      "best_epoch": 2
+    },
+    {
+      "year": 2025,
+      "mode": "rank",
+      "seed": 0,
+      "epochs_run": 13,
+      "best_epoch": 3
+    },
+    {
+      "year": 2025,
+      "mode": "rank",
+      "seed": 1,
+      "epochs_run": 11,
+      "best_epoch": 1
+    },
+    {
+      "year": 2025,
+      "mode": "rank",
+      "seed": 2,
+      "epochs_run": 19,
+      "best_epoch": 9
+    },
+    {
+      "year": 2025,
+      "mode": "mse",
+      "seed": 0,
+      "epochs_run": 11,
+      "best_epoch": 1
+    },
+    {
+      "year": 2025,
+      "mode": "mse",
+      "seed": 1,
+      "epochs_run": 15,
+      "best_epoch": 5
+    },
+    {
+      "year": 2025,
+      "mode": "mse",
+      "seed": 2,
+      "epochs_run": 12,
+      "best_epoch": 2
+    },
+    {
+      "year": 2026,
+      "mode": "rank",
+      "seed": 0,
+      "epochs_run": 11,
+      "best_epoch": 1
+    },
+    {
+      "year": 2026,
+      "mode": "rank",
+      "seed": 1,
+      "epochs_run": 11,
+      "best_epoch": 1
+    },
+    {
+      "year": 2026,
+      "mode": "rank",
+      "seed": 2,
+      "epochs_run": 12,
+      "best_epoch": 2
+    },
+    {
+      "year": 2026,
+      "mode": "mse",
+      "seed": 0,
+      "epochs_run": 12,
+      "best_epoch": 2
+    },
+    {
+      "year": 2026,
+      "mode": "mse",
+      "seed": 1,
+      "epochs_run": 12,
+      "best_epoch": 2
+    },
+    {
+      "year": 2026,
+      "mode": "mse",
+      "seed": 2,
+      "epochs_run": 11,
+      "best_epoch": 1
+    }
+  ],
+  "summary_rows_recomputed": 220,
+  "training_budget_rows_recomputed": 20,
+  "simulation_series": 44,
+  "validation_selection_checked": true,
+  "residual_projection_recomputed": true,
+  "prediction_keys_and_boundaries_checked": true,
+  "cash_costs_nav_and_trades_checked": true,
+  "inference_scope": "Exploratory observed years; not untouched out-of-sample evidence"
+}

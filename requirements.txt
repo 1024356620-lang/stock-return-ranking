@@ -1,7 +1,6 @@
-# Exact training environment versions were not supplied.
-numpy
-pandas
-torch
-scipy
-matplotlib
-pyarrow
+numpy==2.5.1
+pandas==3.0.5
+scipy==1.18.1
+pyarrow==26.0.0
+torch==2.11.0
+matplotlib==3.11.1

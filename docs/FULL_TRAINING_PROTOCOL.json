@@ -1,0 +1,62 @@
+{
+  "purpose": "Restore original GRU training and test incremental information beyond low volatility and turnover",
+  "years": [
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "training": {
+    "max_epochs": 50,
+    "patience": 10,
+    "daily_max_stocks": 100,
+    "dates_per_update": 1,
+    "daily_sampling": true,
+    "validation_all_dates": true,
+    "scheduler_factor": 0.5,
+    "scheduler_patience": 2,
+    "selection_metric": "validation daily Rank IC",
+    "gpu_if_available": true
+  },
+  "fixed_models": [
+    "gru_rank",
+    "gru_mse",
+    "gru_rank_neutral",
+    "low_volatility",
+    "negative_turnover",
+    "equal_weight"
+  ],
+  "neutralization": "Each date, OLS regression of ensemble percentile score on intercept, cross-sectional percentile of 20-day volatility and turnover; residual is score; no return labels used",
+  "validation_candidates": {
+    "score": [
+      "gru_rank",
+      "gru_rank_neutral"
+    ],
+    "rebalance_sessions": [
+      5,
+      10,
+      20
+    ],
+    "retention_buffer": [
+      0,
+      0.1
+    ]
+  },
+  "validation_selection": "Highest net Sharpe at 25bps per side; ties choose lower annual traded notional, then raw score, 5 sessions, zero buffer; no evaluation-year returns used",
+  "validation_evaluation_end": "Last validation signal with label ending before evaluation-year start; score candidates share identical dates and stocks",
+  "primary_comparison": "Fixed raw rank Q5 vs low-volatility and equal-weight, same execution convention",
+  "secondary_comparison": "Validation-selected policy vs low-volatility and equal-weight using same selected annual rebalance frequency and retention buffer where applicable",
+  "cost_scenarios_bps": [
+    0,
+    10,
+    25,
+    50
+  ],
+  "inference_scope": "All years exploratory; earlier years and 2026 already observed in prior work; validation reused for early stopping and strategy selection",
+  "stop_rule": "If no stable net-return or IC increment across years after exposure controls, retain as model-comparison research and do not claim robust alpha"
+}

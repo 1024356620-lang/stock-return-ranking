@@ -1,0 +1,14 @@
+{
+  "mode": "mse",
+  "seed": 2,
+  "n_params": 14081,
+  "best_epoch": 2,
+  "elapsed_sec": 151.46655821800232,
+  "valid_rank_ic": 0.054445919526231165,
+  "test_rank_ic": -0.010204156957173968,
+  "test_mse": 0.0033508598100192378,
+  "test_score_std": 0.01946767419576645,
+  "test_daily_score_std_mean": 0.0190452335167764,
+  "test_unique_score_ratio_mean": 0.9999857570146703,
+  "test_constant_pred_days": 0
+}

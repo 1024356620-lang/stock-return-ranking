@@ -1,3 +1,5 @@
+> **历史版本说明（2026-12-02）**：本页保留旧实验，仅用于追溯。当前简历方案、费用后结果与复现命令以[当前首页](../README.md)及 `project.py report/verify` 为准；不要将本页数字当作最新成果。
+
 # 数据与运行指南
 
 ## 1. 环境
@@ -101,3 +103,4 @@ python project.py run compare_gru_ridge --year 2023 --gru-root runs/experiment_A
 提交README、project.py、scripts、docs、requirements.txt、.gitignore与results。原始数据、runs、权重、逐股票预测由.gitignore排除；不要强制添加这些文件。
 
 首次克隆后，已发布结果可直接核验。训练重现需要另行提供合适的数据来源与权限。原始行情由使用者按数据来源许可自行提供，不随仓库分发。
+

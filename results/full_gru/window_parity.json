@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "stocks": [
+    "sh.600004",
+    "sh.600008"
+  ],
+  "samples": {
+    "train": 838,
+    "valid": 474,
+    "test": 474
+  },
+  "scaler_windows_labels_split_keys": "exactly equal to original make_windows and fit_scaler"
+}

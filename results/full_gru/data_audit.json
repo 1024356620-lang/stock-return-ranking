@@ -1,0 +1,13 @@
+{
+  "rows": 450144,
+  "stocks": 300,
+  "first_date": "2020-01-02",
+  "last_date": "2026-09-30",
+  "max_return_reconstruction_error": 0.0,
+  "zero_or_missing_volume_rows": 459,
+  "abs_return_over_30pct": 3,
+  "max_label_reconstruction_error": 0.0,
+  "labels_not_exactly_5_calendar_sessions": 0,
+  "universe": "Static 300-stock source pool; historical constituent / delisting coverage unverified",
+  "adjustment": "Original loader requests BaoStock adjustflag=1; provenance not independently redownloaded"
+}

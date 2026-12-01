@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "tests_run": 16,
+  "environment": "torch 2.11.0+cu128; unit tests use CPU operations",
+  "suite": [
+    "test_portfolio_upgrade",
+    "test_full_gru"
+  ],
+  "test_source_sha256": {
+    "test_portfolio_upgrade": "531666296711b8d902883831ff3c1fd16e12d2f2cf7dd40ab94bad07757f80c7",
+    "test_full_gru": "e2b2958022127550ccf058b0e861e321a30cafc0a92d52930bbbf5e94b343054"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "year": 2026,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "threads": 1,
+  "device": "cuda",
+  "epochs": 50,
+  "patience": 10,
+  "daily_max_stocks": 100,
+  "train_stride": 1,
+  "validation_stride": 1,
+  "dates_per_update": 1,
+  "scheduler": {
+    "factor": 0.5,
+    "patience": 2,
+    "threshold": 0.0001
+  },
+  "features": [
+    "ret_1d",
+    "ma5_dev",
+    "ma20_dev",
+    "log_vol_ratio",
+    "turnover",
+    "amplitude",
+    "vol_20d"
+  ],
+  "scaler": "original raw training-date rows, ddof=1",
+  "torch": "2.11.0+cu128",
+  "python": "3.12.7",
+  "data_sha256": "5f1bf54ef7a0fbddea3ceda249a73238047c90541de325ed8b454ff8e5c85a45",
+  "training_dependency_sha256": {
+    "run_crossyear.py": "4552cbbf4cb8d25263eea1ee084b09482c6af32a23a9743cea858df39dc448c9",
+    "_crossyear_data.py": "3235e3a2660cda739fca3a67628a03be385f637191105b076f49f17bb9b6385f",
+    "run_portfolio_upgrade.py": "1422f25fa5465e85410280ea93d8ed6ee6481eb7620e0f7bcd9fc9dca1f820cf"
+  },
+  "code_sha256": "1c0f3ea4fd04e459d6668df900ed1bef2e7bfa1b0ead88df3401fa1ece2baf39"
+}

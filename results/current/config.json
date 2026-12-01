@@ -1,0 +1,20 @@
+{
+  "description": "GRU; fixed5-day top quintile group5, cost25bps; 2023-01-03 to2026-09-30; no claim of alpha",
+  "checks": [
+    [
+      "gru_rank",
+      "total_return",
+      "33.02%"
+    ],
+    [
+      "gru_rank",
+      "annual_return",
+      "8.24%"
+    ],
+    [
+      "gru_rank",
+      "max_drawdown",
+      "-20.42%"
+    ]
+  ]
+}

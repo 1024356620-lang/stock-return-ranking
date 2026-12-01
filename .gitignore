@@ -1,23 +1,19 @@
-# 本地数据和实验缓存
-/klines.pkl
-/seq_features.parquet
-/runs/
-/data/
-*.pkl
-*.pickle
-*.parquet
-*.pt
-*.pth
-*.npz
-# Python环境与缓存
 __pycache__/
 *.py[cod]
 .venv/
 venv/
 .env
 .env.*
-# 编辑器及系统文件
-.vscode/
-.idea/
+/raw_data/
+/data/
+/klines.pkl
+/seq_features.parquet
+/runs/
+*.pkl
+*.pickle
+*.parquet
+*.pt
+*.pth
+*.npz
 .DS_Store
 Thumbs.db

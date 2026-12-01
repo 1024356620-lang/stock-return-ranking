@@ -1,0 +1,13 @@
+{
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "cudnn": 91900,
+  "device": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "forward_max_abs_error": 1.2665987014770508e-07,
+  "hundred_daily_updates_seconds": 2.3057846000010613,
+  "peak_allocated_mb": 286.11376953125,
+  "status": "passed",
+  "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+  "cudnn_deterministic": true,
+  "tf32": false
+}

@@ -1,0 +1,38 @@
+{
+  "2023": {
+    "model": "gru_rank",
+    "rebalance": 20,
+    "buffer": 0.1,
+    "validation_sharpe": -0.40256575697314395,
+    "validation_total_return": -0.08835181322809105,
+    "validation_year": 2022,
+    "evaluation_year": 2023
+  },
+  "2024": {
+    "model": "gru_rank",
+    "rebalance": 20,
+    "buffer": 0.0,
+    "validation_sharpe": 1.002319235298385,
+    "validation_total_return": 0.10364808656771984,
+    "validation_year": 2023,
+    "evaluation_year": 2024
+  },
+  "2025": {
+    "model": "gru_rank",
+    "rebalance": 20,
+    "buffer": 0.0,
+    "validation_sharpe": 1.2361061658068353,
+    "validation_total_return": 0.2917254315841158,
+    "validation_year": 2024,
+    "evaluation_year": 2025
+  },
+  "2026": {
+    "model": "gru_rank_neutral",
+    "rebalance": 20,
+    "buffer": 0.1,
+    "validation_sharpe": 1.7837326475300073,
+    "validation_total_return": 0.3189943318718713,
+    "validation_year": 2025,
+    "evaluation_year": 2026
+  }
+}
