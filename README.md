@@ -1,8 +1,10 @@
 # 股票收益截面预测：GRU建模与增量检验
 
+**最新研究**　[GRU 双模型与四种排序损失对照](https://github.com/1024356620-lang/stock-return-ranking/tree/research/gru-dynamic-2026) · [聚宽回测曲线与结果（GRU 选股、商品期货）](https://github.com/1024356620-lang/stock-return-ranking/tree/research/gru-dynamic-2026/reports/joinquant)
+
 基于7项量价特征和60条个股历史记录窗口，比较GRU回归与成对排序损失。当前版本恢复每日抽样训练，采用年度滚动划分、3种子预测集成、跨期标签清理，并新增费用后组合回测、简单基线及HAC/区块Bootstrap/Holm检验。
 
-## 简历对应的真实结果
+## 早期固定样本实验结果
 
 **固定5日调仓、排序分数最高组（`model=gru_rank, group=5`），单边成本0.25%，2023-01-03—2026-09-30：**
 
@@ -41,7 +43,7 @@ python project.py report
 python project.py verify
 ```
 
-仅需Python标准库。重算当前公开组合的累计/年化收益、日频夏普、最大回撤，核对简历33.02%/8.24%/20.42%与24项检验，验证发布文件哈希。它不重新训练，也不独立证明原始数据无偏。
+仅需Python标准库。重算当前公开组合的累计/年化收益、日频夏普、最大回撤，核对早期实验的33.02%/8.24%/20.42%与24项检验，验证发布文件哈希。它不重新训练，也不独立证明原始数据无偏。
 
 - [当前组合日收益](results/current/daily.csv) / [当前汇总](results/current/summary.csv)
 - [全方案、分组和成本结果](results/full_gru/summary.csv) / [逐日IC](results/full_gru/daily_rank_ic.csv)
