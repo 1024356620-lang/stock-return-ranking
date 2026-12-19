@@ -1,0 +1,4 @@
+*.zip
+daily11/
+check11_*/
+__pycache__/
